@@ -1,0 +1,28 @@
+name: "♻️ Refactor"
+description: 기존 코드 구조 개선
+title: "[REFACTOR] "
+labels: ["refactor"]
+body:
+  - type: textarea
+    id: reason
+    attributes:
+      label: 📌 리팩토링 목적
+      description: 기존 코드의 문제점과 개선 목적을 작성해주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: ✅ 작업 상세 내용
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: 🔗 참고 자료
