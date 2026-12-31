@@ -1,0 +1,30 @@
+name: "🔧 Chore"
+description: 환경 설정, 의존성 및 기타 작업
+title: "[CHORE] "
+labels: ["chore"]
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: ✨ 작업 목적
+      placeholder: 어떤 설정이나 의존성을 변경하며 왜 필요한지 설명해 주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: ✅ 작업 상세
+      description: 세부 작업을 체크리스트로 작성해 주세요.
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 💬 기타 사항
+      placeholder: 논의할 점, 고민 중인 내용이나 참고 링크를 자유롭게 적어 주세요.
