@@ -1,0 +1,382 @@
+.button {
+  --btn-font-b1-size: 20px;
+  --btn-font-b2-size: 18px;
+  --btn-font-b3-size: 16px;
+  --btn-font-weight-medium: 500;
+  --btn-color-dark: #303038;
+  --btn-color-dark-hover: #25252c;
+  --btn-color-text-default: #121212;
+  --btn-color-disabled-bg: #e9e9ec;
+  --btn-color-disabled-text: #8a8a90;
+  --btn-color-secondary-bg: #f9f9f9;
+  --btn-color-secondary-hover: #f0f0f2;
+  --btn-color-white: #ffffff;
+  --btn-color-white-hover: #f7f7f8;
+  --btn-color-border-light: #ebebeb;
+  --btn-color-border-google: rgba(116, 119, 117, 0.44);
+  --btn-color-artwork-border: #e4e4e4;
+  --btn-color-artwork-ring: #edeeec;
+  --btn-color-destructive: #e5262b;
+  --btn-color-destructive-hover: #cc1f24;
+  --btn-color-kakao: #fee500;
+  --btn-color-kakao-hover: #f2da00;
+  --btn-color-kakao-text: rgba(0, 0, 0, 0.85);
+  --btn-color-naver: #03c75a;
+  --btn-color-naver-hover: #02b350;
+  --btn-color-google-text: #1f1f1f;
+  --btn-color-black: #000000;
+  --btn-color-black-hover: #1f1f24;
+  --btn-color-close-icon: #646464;
+  --btn-focus-ring: #2563eb;
+  --btn-focus-ring-destructive: #e5262b;
+
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 20px;
+  border: none;
+  margin: 0;
+  font-family:
+    'Pretendard',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Apple SD Gothic Neo',
+    'Noto Sans KR',
+    sans-serif;
+  font-size: var(--btn-font-b2-size);
+  font-weight: var(--btn-font-weight-medium);
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    opacity 140ms ease;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--btn-focus-ring);
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+.iconSlot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* 일반·팝업 버튼 */
+.largePrimary {
+  width: 468px;
+  height: 65px;
+  padding: 0 24px;
+  border-radius: 16px;
+  background-color: var(--btn-color-dark);
+  color: var(--btn-color-white);
+  font-size: var(--btn-font-b2-size);
+}
+
+.largePrimary:hover:not(:disabled) {
+  background-color: var(--btn-color-dark-hover);
+}
+
+.largePrimary:disabled {
+  background-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
+
+.largeSecondary {
+  width: 126px;
+  height: 65px;
+  border-radius: 16px;
+  background-color: var(--btn-color-secondary-bg);
+  color: var(--btn-color-text-default);
+  font-size: var(--btn-font-b2-size);
+}
+
+.largeSecondary:hover:not(:disabled) {
+  background-color: var(--btn-color-secondary-hover);
+}
+
+.largeSecondary:disabled {
+  background-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
+
+.topAction {
+  width: 200px;
+  height: 54px;
+  padding: 0 24px 0 20px;
+  border-radius: 15px;
+  background-color: var(--btn-color-dark);
+  color: var(--btn-color-white);
+  font-size: var(--btn-font-b1-size);
+}
+
+.topAction:hover:not(:disabled) {
+  background-color: var(--btn-color-dark-hover);
+}
+
+.topAction:disabled {
+  background-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
+
+.whiteOutline {
+  width: 186px;
+  height: 64px;
+  gap: 6px;
+  border-radius: 15px;
+  background-color: var(--btn-color-white);
+  border: 1px solid var(--btn-color-border-light);
+  color: var(--btn-color-text-default);
+  font-size: var(--btn-font-b3-size);
+}
+
+.whiteOutline:hover:not(:disabled) {
+  background-color: var(--btn-color-white-hover);
+}
+
+.whiteOutline:disabled {
+  background-color: var(--btn-color-disabled-bg);
+  border-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
+
+.popupCancel {
+  width: 234px;
+  height: 60px;
+  border-radius: 16px;
+  background-color: var(--btn-color-secondary-bg);
+  color: var(--btn-color-text-default);
+  font-size: var(--btn-font-b2-size);
+}
+
+.popupCancel:hover:not(:disabled) {
+  background-color: var(--btn-color-secondary-hover);
+}
+
+.popupCancel:disabled {
+  background-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
+
+.popupConfirm {
+  width: 234px;
+  height: 60px;
+  border-radius: 16px;
+  background-color: var(--btn-color-dark);
+  color: var(--btn-color-white);
+  font-size: var(--btn-font-b2-size);
+}
+
+.popupConfirm:hover:not(:disabled) {
+  background-color: var(--btn-color-dark-hover);
+}
+
+.popupConfirm:disabled {
+  background-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
+
+.popupDelete {
+  width: 234px;
+  height: 60px;
+  border-radius: 16px;
+  background-color: var(--btn-color-destructive);
+  color: var(--btn-color-white);
+  font-size: var(--btn-font-b2-size);
+}
+
+.popupDelete:hover:not(:disabled) {
+  background-color: var(--btn-color-destructive-hover);
+}
+
+.popupDelete:focus-visible {
+  outline-color: var(--btn-focus-ring-destructive);
+}
+
+.popupDelete:disabled {
+  background-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
+
+/* 소셜 로그인 버튼 */
+.social {
+  justify-content: space-between;
+  gap: 0;
+  width: 480px;
+  height: 64px;
+  border-radius: 12px;
+  padding: 0 24px;
+  font-size: var(--btn-font-b2-size);
+}
+
+.socialIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.socialSpacer {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.socialLabel {
+  display: inline-block;
+  text-align: center;
+}
+
+.socialKakao {
+  background-color: var(--btn-color-kakao);
+  color: var(--btn-color-kakao-text);
+}
+
+.socialKakao:hover:not(:disabled) {
+  background-color: var(--btn-color-kakao-hover);
+}
+
+.socialNaver {
+  background-color: var(--btn-color-naver);
+  color: var(--btn-color-white);
+}
+
+.socialNaver:hover:not(:disabled) {
+  background-color: var(--btn-color-naver-hover);
+}
+
+.socialGoogle {
+  background-color: var(--btn-color-white);
+  border: 1px solid var(--btn-color-border-google);
+  color: var(--btn-color-google-text);
+}
+
+.socialGoogle:hover:not(:disabled) {
+  background-color: var(--btn-color-white-hover);
+}
+
+.social:disabled {
+  opacity: 0.5;
+}
+
+/* 아이콘 전용 버튼 */
+.iconOnly {
+  padding: 0;
+  gap: 0;
+}
+
+.navCircle {
+  width: 56px;
+  height: 56px;
+  border-radius: 28px;
+  background-color: var(--btn-color-black);
+  color: var(--btn-color-white);
+}
+
+.navCircle:hover:not(:disabled) {
+  background-color: var(--btn-color-black-hover);
+}
+
+.navCircle:disabled {
+  background-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
+
+.close {
+  width: 54px;
+  height: 54px;
+  border-radius: 27px;
+  background-color: transparent;
+  color: var(--btn-color-close-icon);
+}
+
+.close:hover:not(:disabled) {
+  background-color: rgba(48, 48, 56, 0.06);
+}
+
+.close:disabled {
+  color: var(--btn-color-disabled-text);
+}
+
+.zoom {
+  width: 34px;
+  height: 34px;
+  border-radius: 17px;
+  background-color: var(--btn-color-white);
+  border: 1px solid var(--btn-color-border-light);
+  color: var(--btn-color-text-default);
+}
+
+.zoom:hover:not(:disabled) {
+  background-color: var(--btn-color-white-hover);
+}
+
+.zoom:disabled {
+  background-color: var(--btn-color-disabled-bg);
+  border-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
+
+/* 작품 선택 버튼 */
+.artworkSelect {
+  width: 54px;
+  height: 54px;
+  border-radius: 27px;
+  background-color: transparent;
+}
+
+.artworkSelectSelected {
+  background-color: var(--btn-color-artwork-ring);
+}
+
+.artworkSelectInner {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 24px;
+  background-color: var(--btn-color-white);
+  border: 1px solid var(--btn-color-artwork-border);
+  color: var(--btn-color-black);
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease;
+}
+
+.artworkSelect:hover:not(:disabled) .artworkSelectInner {
+  background-color: var(--btn-color-white-hover);
+}
+
+.artworkSelectSelected .artworkSelectInner {
+  background-color: var(--btn-color-dark);
+  border-color: var(--btn-color-dark);
+  color: var(--btn-color-white);
+}
+
+.artworkSelectSelected:hover:not(:disabled) .artworkSelectInner {
+  background-color: var(--btn-color-dark-hover);
+}
+
+.artworkSelect:disabled .artworkSelectInner {
+  background-color: var(--btn-color-disabled-bg);
+  border-color: var(--btn-color-disabled-bg);
+  color: var(--btn-color-disabled-text);
+}
