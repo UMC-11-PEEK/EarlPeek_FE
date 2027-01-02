@@ -1,0 +1,120 @@
+/* 공통 */
+.card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid #ebebeb;
+  border-radius: 20px;
+  background-color: #ffffff;
+  color: #121212;
+  font-family:
+    'Pretendard',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Apple SD Gothic Neo',
+    'Noto Sans KR',
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease;
+}
+
+.card:hover {
+  background-color: #f7f7f8;
+}
+
+.card:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.selected {
+  border-color: #303038;
+  background-color: #303038;
+  color: #ffffff;
+}
+
+.selected:hover {
+  border-color: #25252c;
+  background-color: #25252c;
+}
+
+.image {
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  overflow: hidden;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 작은 카드 */
+.small {
+  max-width: 412px;
+  height: 96px;
+  padding: 11px;
+}
+
+.smallImage {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+}
+
+.text {
+  margin: 0;
+  color: #5c5c62;
+}
+
+.selected .text {
+  color: inherit;
+}
+
+/* 큰 카드 */
+.large {
+  max-width: 352px;
+  height: 148px;
+  padding: 13px 23px 13px 19px;
+}
+
+.largeImage {
+  width: 120px;
+  height: 120px;
+  border-radius: 20px;
+}
+
+.representative {
+  margin: 4px 0 0;
+  font-weight: 500;
+}
+
+.handle {
+  flex-shrink: 0;
+  color: #5c5c62;
+}
+
+/* 추가 */
+.add {
+  justify-content: center;
+  gap: 6px;
+  max-width: 412px;
+  height: 148px;
+  font-size: 18px;
+  font-weight: 500;
+}
