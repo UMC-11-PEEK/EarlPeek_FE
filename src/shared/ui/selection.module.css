@@ -1,0 +1,564 @@
+.root {
+  --sel-font-family:
+    'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR',
+    sans-serif;
+  --sel-font-gothic-preview: 'Noto Sans KR', 'Pretendard', sans-serif;
+  --sel-font-serif: 'Noto Serif KR', 'AppleMyungjo', 'Batang', Georgia, serif;
+  --sel-color-dark: #303038;
+  --sel-color-dark-hover: #25252c;
+  --sel-color-text-primary: #121212;
+  --sel-color-text-secondary: #5c5c63;
+  --sel-color-text-tab-default: rgba(18, 18, 18, 0.6);
+  --sel-color-text-tab-count: rgba(18, 18, 18, 0.4);
+  --sel-color-text-ratio: #767676;
+  --sel-color-white: #ffffff;
+  --sel-color-white-muted: rgba(255, 255, 255, 0.6);
+  --sel-color-white-hover: #f7f7f8;
+  --sel-color-surface: #f9f9f9;
+  --sel-color-surface-hover: #f0f0f2;
+  --sel-color-border-light: #ebebeb;
+  --sel-color-border-circle: #d5d5da;
+  --sel-color-track-inactive: #e5e5e7;
+  --sel-color-disabled-bg: #e9e9ec;
+  --sel-color-disabled-text: #8a8a90;
+  --sel-color-recommend: #5453d0;
+  --sel-color-recommend-hover: #4746bd;
+  --sel-focus-ring: #2563eb;
+
+  box-sizing: border-box;
+  font-family: var(--sel-font-family);
+  letter-spacing: -0.02em;
+}
+
+.control {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-family: var(--sel-font-family);
+  letter-spacing: -0.02em;
+  user-select: none;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    color 140ms ease,
+    transform 140ms ease;
+}
+
+.control:focus-visible {
+  outline: 2px solid var(--sel-focus-ring);
+  outline-offset: 2px;
+}
+
+.control:disabled {
+  cursor: not-allowed;
+}
+
+/* 탭 (탭, 선택 / 탭, 기본) */
+.tabList {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 125px;
+  height: 54px;
+  padding: 0 24px;
+  border-radius: 15px;
+  background-color: var(--sel-color-surface);
+  color: var(--sel-color-text-tab-default);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.tab:hover:not(:disabled) {
+  background-color: var(--sel-color-surface-hover);
+}
+
+.tabSelected {
+  background-color: var(--sel-color-dark);
+  color: var(--sel-color-white);
+}
+
+.tabSelected:hover:not(:disabled) {
+  background-color: var(--sel-color-dark-hover);
+}
+
+.tab:disabled {
+  background-color: var(--sel-color-disabled-bg);
+  color: var(--sel-color-disabled-text);
+}
+
+.tabCount {
+  color: var(--sel-color-text-tab-count);
+}
+
+.tabSelected .tabCount {
+  color: var(--sel-color-white-muted);
+}
+
+.tab:disabled .tabCount {
+  color: var(--sel-color-disabled-text);
+}
+
+/* 선택 바 (선택 바 / 선택 바, 상단) */
+.segmented {
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  align-items: stretch;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 15px;
+  background-color: var(--sel-color-surface);
+}
+
+.segmentedDefault {
+  min-width: 234px;
+  height: 64px;
+}
+
+.segmentedTop {
+  min-width: 220px;
+  height: 54px;
+}
+
+.segmentedOption {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 16px;
+  border-radius: 12px;
+  background-color: transparent;
+  color: var(--sel-color-text-secondary);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.segmentedOption:hover:not(:disabled) {
+  color: var(--sel-color-text-primary);
+}
+
+.segmentedOptionSelected {
+  background-color: var(--sel-color-dark);
+  color: var(--sel-color-white);
+}
+
+.segmentedOptionSelected:hover:not(:disabled) {
+  background-color: var(--sel-color-dark-hover);
+  color: var(--sel-color-white);
+}
+
+.segmentedOption:disabled {
+  color: var(--sel-color-disabled-text);
+}
+
+/* 칩 (칩, 선택 / 칩, 기본) */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 99px;
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 22px;
+  background-color: var(--sel-color-white);
+  border: 1px solid var(--sel-color-border-light);
+  color: var(--sel-color-text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.chip:hover:not(:disabled) {
+  background-color: var(--sel-color-white-hover);
+}
+
+.chipSelected {
+  background-color: var(--sel-color-dark);
+  border-color: var(--sel-color-dark);
+  color: var(--sel-color-white);
+}
+
+.chipSelected:hover:not(:disabled) {
+  background-color: var(--sel-color-dark-hover);
+  border-color: var(--sel-color-dark-hover);
+}
+
+.chip:disabled {
+  background-color: var(--sel-color-disabled-bg);
+  border-color: var(--sel-color-disabled-bg);
+  color: var(--sel-color-disabled-text);
+}
+
+/* 글꼴 카드 (글꼴 카드, 선택 131x160 / 글꼴 카드, 기본 133x160) */
+.fontCard {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 133px;
+  height: 160px;
+  padding: 16px;
+  border-radius: 18px;
+  background-color: var(--sel-color-white);
+  border: 1px solid var(--sel-color-border-light);
+  color: var(--sel-color-text-primary);
+}
+
+.fontCard:hover:not(:disabled) {
+  background-color: var(--sel-color-white-hover);
+}
+
+.fontCardSelected {
+  width: 131px;
+  background-color: var(--sel-color-dark);
+  border-color: var(--sel-color-dark);
+  color: var(--sel-color-white);
+}
+
+.fontCardSelected:hover:not(:disabled) {
+  background-color: var(--sel-color-dark-hover);
+  border-color: var(--sel-color-dark-hover);
+}
+
+.fontCard:disabled {
+  background-color: var(--sel-color-disabled-bg);
+  border-color: var(--sel-color-disabled-bg);
+  color: var(--sel-color-disabled-text);
+}
+
+.fontPreview {
+  font-family: var(--sel-font-gothic-preview);
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.fontPreviewSerif {
+  font-family: var(--sel-font-serif);
+  font-weight: 400;
+}
+
+.fontLabel {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--sel-color-text-secondary);
+}
+
+.fontCardSelected .fontLabel {
+  color: var(--sel-color-white);
+}
+
+.fontCard:disabled .fontLabel {
+  color: var(--sel-color-disabled-text);
+}
+
+/* 체크 (체크, 선택 / 체크, 기본) */
+.checkboxWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkboxWrapperDisabled {
+  cursor: not-allowed;
+}
+
+.checkboxInput {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.checkboxVisual {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 13px;
+  background-color: transparent;
+  border: 1px solid var(--sel-color-border-circle);
+  color: var(--sel-color-white);
+  flex-shrink: 0;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease;
+}
+
+.checkboxWrapper:hover .checkboxInput:not(:disabled) + .checkboxVisual {
+  background-color: var(--sel-color-white-hover);
+}
+
+.checkboxInput:checked + .checkboxVisual {
+  background-color: var(--sel-color-dark);
+  border-color: var(--sel-color-dark);
+}
+
+.checkboxWrapper:hover .checkboxInput:checked:not(:disabled) + .checkboxVisual {
+  background-color: var(--sel-color-dark-hover);
+  border-color: var(--sel-color-dark-hover);
+}
+
+.checkboxInput:focus-visible + .checkboxVisual {
+  outline: 2px solid var(--sel-focus-ring);
+  outline-offset: 2px;
+}
+
+.checkboxInput:disabled + .checkboxVisual {
+  background-color: var(--sel-color-disabled-bg);
+  border-color: var(--sel-color-disabled-bg);
+  color: var(--sel-color-disabled-text);
+}
+
+.checkboxLabel {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--sel-color-text-primary);
+}
+
+/* 스위치 (스위치, 켜짐 / 꺼짐) */
+.switch {
+  display: inline-flex;
+  align-items: center;
+  width: 56px;
+  height: 32px;
+  padding: 4px;
+  border-radius: 16px;
+  background-color: var(--sel-color-border-circle);
+}
+
+.switch:hover:not(:disabled) {
+  background-color: #c7c7ce;
+}
+
+.switchChecked {
+  background-color: var(--sel-color-dark);
+}
+
+.switchChecked:hover:not(:disabled) {
+  background-color: var(--sel-color-dark-hover);
+}
+
+.switch:disabled {
+  background-color: var(--sel-color-disabled-bg);
+}
+
+.switchThumb {
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  background-color: var(--sel-color-white);
+  transform: translateX(0);
+  transition: transform 160ms ease;
+}
+
+.switchChecked .switchThumb {
+  transform: translateX(24px);
+}
+
+/* 색 선택 / 색 추가 */
+.colorCircle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 19px;
+  background-color: var(--sel-color-white);
+  border: 1px solid var(--sel-color-border-light);
+}
+
+.colorCircle:hover:not(:disabled) {
+  background-color: var(--sel-color-white-hover);
+}
+
+.colorSwatchSelected {
+  background-color: transparent;
+  border: 2px solid var(--sel-color-dark);
+}
+
+.colorSwatchSelected:hover:not(:disabled) {
+  border-color: var(--sel-color-dark-hover);
+}
+
+.colorSwatchDot {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+}
+
+.colorAdd {
+  color: var(--sel-color-text-secondary);
+}
+
+.colorCircle:disabled {
+  opacity: 0.5;
+}
+
+/* 슬라이더 */
+.slider {
+  --sel-slider-percent: 0%;
+
+  box-sizing: border-box;
+  appearance: none;
+  -webkit-appearance: none;
+  width: 366px;
+  max-width: 100%;
+  height: 18px;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.slider:focus-visible {
+  outline: 2px solid var(--sel-focus-ring);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.slider:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 30px;
+  background: linear-gradient(
+    to right,
+    var(--sel-color-dark) 0%,
+    var(--sel-color-dark) var(--sel-slider-percent),
+    var(--sel-color-track-inactive) var(--sel-slider-percent),
+    var(--sel-color-track-inactive) 100%
+  );
+}
+
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -6px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--sel-color-dark);
+  box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.15);
+  transition: transform 140ms ease;
+}
+
+.slider:hover:not(:disabled)::-webkit-slider-thumb {
+  transform: scale(1.08);
+}
+
+.slider::-moz-range-track {
+  height: 6px;
+  border-radius: 30px;
+  background-color: var(--sel-color-track-inactive);
+}
+
+.slider::-moz-range-progress {
+  height: 6px;
+  border-radius: 30px;
+  background-color: var(--sel-color-dark);
+}
+
+.slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--sel-color-dark);
+  box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.15);
+  transition: transform 140ms ease;
+}
+
+/* 비율 태그 / 추천 태그 */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 9px;
+  font-family: var(--sel-font-family);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.tagInteractive {
+  cursor: pointer;
+}
+
+.tagRatio {
+  min-width: 57px;
+  height: 30px;
+  padding: 5px 7px;
+  border-radius: 10px;
+  background-color: var(--sel-color-white);
+  border: 1px solid var(--sel-color-border-light);
+  color: var(--sel-color-text-ratio);
+}
+
+.tagRatio.tagInteractive:hover:not(:disabled) {
+  background-color: var(--sel-color-white-hover);
+}
+
+.tagRatioSelected {
+  background-color: var(--sel-color-dark);
+  border-color: var(--sel-color-dark);
+  color: var(--sel-color-white);
+}
+
+.tagRecommend {
+  min-width: 40px;
+  height: 34px;
+  border-radius: 30px;
+  background-color: var(--sel-color-recommend);
+  border: none;
+  color: var(--sel-color-white);
+}
+
+.tagRecommend.tagInteractive:hover:not(:disabled) {
+  background-color: var(--sel-color-recommend-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .control,
+  .checkboxVisual,
+  .switchThumb,
+  .slider::-webkit-slider-thumb,
+  .slider::-moz-range-thumb {
+    transition: none;
+  }
+}
