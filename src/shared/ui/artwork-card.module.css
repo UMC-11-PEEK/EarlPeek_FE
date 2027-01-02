@@ -115,6 +115,21 @@
   gap: 6px;
   max-width: 412px;
   height: 148px;
-  font-size: 18px;
-  font-weight: 500;
+  border: var(--border-width-default) solid var(--color-border-default);
+  border-radius: var(--radius-20);
+  background-color: var(--color-surface);
+  color: var(--color-text-default);
+  font-family: var(--font-pretendard);
+  font-size: var(--font-size-b2);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.add:hover {
+  background-color: var(--color-surface-hover);
+}
+
+.add:focus-visible {
+  outline-color: var(--color-focus-ring);
 }

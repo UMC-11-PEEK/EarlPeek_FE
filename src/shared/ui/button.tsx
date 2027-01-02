@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
-import { ArrowRightIcon, ImageChangeIcon, PlusIcon } from '@/shared/ui/button-icons';
+import { ArrowRightIcon, ConversionIcon, PlusIcon } from '@/shared/ui/button-icons';
 import styles from '@/shared/ui/button.module.css';
 
 export type ButtonVariant =
@@ -33,7 +33,7 @@ function resolveDefaultLeadingIcon(variant: ButtonVariant): ReactNode {
     return <PlusIcon />;
   }
   if (variant === 'white-outline') {
-    return <ImageChangeIcon />;
+    return <ConversionIcon />;
   }
   return null;
 }
@@ -56,8 +56,10 @@ export function Button({
   ...props
 }: ButtonProps) {
   if (!variant) {
+    const composedClassName = [styles.nativeButton, className].filter(Boolean).join(' ');
+
     return (
-      <button type={type} className={className} {...props}>
+      <button type={type} className={composedClassName} {...props}>
         {children}
       </button>
     );

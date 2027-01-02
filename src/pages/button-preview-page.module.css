@@ -1,0 +1,39 @@
+.preview {
+  max-width: 1720px;
+  margin-inline: auto;
+  padding: 32px;
+  color: var(--color-text-default);
+}
+
+.preview > h1 {
+  margin: 0 0 32px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 28px 48px;
+}
+
+.row + .row {
+  margin-top: 48px;
+}
+
+.example {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+
+.example > button {
+  max-width: 100%;
+}
+
+.details {
+  margin-top: 4px;
+  color: var(--color-text-description);
+}
