@@ -15,6 +15,21 @@ const appRouter = createBrowserRouter([
     path: '/profile',
     element: <ProfilePage />,
   },
+  ...(import.meta.env.DEV
+    ? [
+        {
+          path: '/components-preview',
+          lazy: async () => {
+            const { ComponentsPreviewPage } = await import('@/pages/components-preview-page');
+            return { Component: ComponentsPreviewPage };
+          },
+        },
+        {
+          path: '/button-preview',
+          element: <Navigate to="/components-preview#buttons" replace />,
+        },
+      ]
+    : []),
   {
     path: '*',
     element: <Navigate to="/login" replace />,

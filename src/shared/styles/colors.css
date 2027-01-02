@@ -19,4 +19,37 @@
   --color-text-disabled: #8a8a90;
   --color-brand-kakao: #fee500;
   --color-brand-naver: #03c75a;
+
+  /* 버튼 상태와 테두리 */
+  --color-action-primary-hover: #25252c;
+  --color-surface-subtle-hover: #f0f0f2;
+  --color-surface-hover: #f7f7f8;
+  --color-text-on-dark: #ffffff;
+  --color-danger-hover: #cc1f24;
+  --color-focus-ring: #2563eb;
+  --color-action-black: #000000;
+  --color-action-black-hover: #1f1f24;
+  --color-icon-button-hover: rgba(48, 48, 56, 0.06);
+  --color-artwork-select-border: #e4e4e4;
+  --color-artwork-select-ring: #edeeec;
+
+  /* 소셜 로그인 버튼 */
+  --color-brand-kakao-hover: #f2da00;
+  --color-brand-kakao-text: rgba(0, 0, 0, 0.85);
+  --color-brand-naver-hover: #02b350;
+  --color-brand-google-border: rgba(116, 119, 117, 0.44);
+  --color-brand-google-text: #1f1f1f;
+
+  /* 선택 컴포넌트 */
+  --color-selection-tab-text: rgba(18, 18, 18, 0.6);
+  --color-selection-tab-count: rgba(18, 18, 18, 0.4);
+  --color-selection-tab-count-selected: rgba(255, 255, 255, 0.6);
+  --color-switch-off-hover: #c7c7ce;
+  --color-slider-track-inactive: #e5e5e7;
+  --color-slider-thumb-shadow: rgba(0, 0, 0, 0.15);
+  --color-tag-ratio-text: #767676;
+  --color-tag-recommended-hover: #4746bd;
+
+  /* 작품 카드 */
+  --color-artwork-card-muted: #5c5c62;
 }

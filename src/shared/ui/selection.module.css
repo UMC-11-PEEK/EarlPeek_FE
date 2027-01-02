@@ -1,33 +1,10 @@
 .root {
-  --sel-font-family:
-    'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR',
-    sans-serif;
   --sel-font-gothic-preview: 'Noto Sans KR', 'Pretendard', sans-serif;
   --sel-font-serif: 'Noto Serif KR', 'AppleMyungjo', 'Batang', Georgia, serif;
-  --sel-color-dark: #303038;
-  --sel-color-dark-hover: #25252c;
-  --sel-color-text-primary: #121212;
-  --sel-color-text-secondary: #5c5c63;
-  --sel-color-text-tab-default: rgba(18, 18, 18, 0.6);
-  --sel-color-text-tab-count: rgba(18, 18, 18, 0.4);
-  --sel-color-text-ratio: #767676;
-  --sel-color-white: #ffffff;
-  --sel-color-white-muted: rgba(255, 255, 255, 0.6);
-  --sel-color-white-hover: #f7f7f8;
-  --sel-color-surface: #f9f9f9;
-  --sel-color-surface-hover: #f0f0f2;
-  --sel-color-border-light: #ebebeb;
-  --sel-color-border-circle: #d5d5da;
-  --sel-color-track-inactive: #e5e5e7;
-  --sel-color-disabled-bg: #e9e9ec;
-  --sel-color-disabled-text: #8a8a90;
-  --sel-color-recommend: #5453d0;
-  --sel-color-recommend-hover: #4746bd;
-  --sel-focus-ring: #2563eb;
 
   box-sizing: border-box;
-  font-family: var(--sel-font-family);
-  letter-spacing: -0.02em;
+  font-family: var(--font-pretendard);
+  letter-spacing: var(--letter-spacing-pretendard);
 }
 
 .control {
@@ -35,8 +12,8 @@
   margin: 0;
   padding: 0;
   border: none;
-  font-family: var(--sel-font-family);
-  letter-spacing: -0.02em;
+  font-family: var(--font-pretendard);
+  letter-spacing: var(--letter-spacing-pretendard);
   user-select: none;
   cursor: pointer;
   transition:
@@ -47,7 +24,7 @@
 }
 
 .control:focus-visible {
-  outline: 2px solid var(--sel-focus-ring);
+  outline: 2px solid var(--color-focus-ring);
   outline-offset: 2px;
 }
 
@@ -70,43 +47,43 @@
   min-width: 125px;
   height: 54px;
   padding: 0 24px;
-  border-radius: 15px;
-  background-color: var(--sel-color-surface);
-  color: var(--sel-color-text-tab-default);
-  font-size: 20px;
-  font-weight: 500;
-  line-height: 1.5;
+  border-radius: var(--radius-15);
+  background-color: var(--color-surface-subtle);
+  color: var(--color-selection-tab-text);
+  font-size: var(--font-size-b1);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-typography);
   white-space: nowrap;
 }
 
 .tab:hover:not(:disabled) {
-  background-color: var(--sel-color-surface-hover);
+  background-color: var(--color-surface-subtle-hover);
 }
 
 .tabSelected {
-  background-color: var(--sel-color-dark);
-  color: var(--sel-color-white);
+  background-color: var(--color-action-primary);
+  color: var(--color-text-on-dark);
 }
 
 .tabSelected:hover:not(:disabled) {
-  background-color: var(--sel-color-dark-hover);
+  background-color: var(--color-action-primary-hover);
 }
 
 .tab:disabled {
-  background-color: var(--sel-color-disabled-bg);
-  color: var(--sel-color-disabled-text);
+  background-color: var(--color-surface-disabled);
+  color: var(--color-text-disabled);
 }
 
 .tabCount {
-  color: var(--sel-color-text-tab-count);
+  color: var(--color-selection-tab-count);
 }
 
 .tabSelected .tabCount {
-  color: var(--sel-color-white-muted);
+  color: var(--color-selection-tab-count-selected);
 }
 
 .tab:disabled .tabCount {
-  color: var(--sel-color-disabled-text);
+  color: var(--color-text-disabled);
 }
 
 /* 선택 바 (선택 바 / 선택 바, 상단) */
@@ -116,9 +93,9 @@
   grid-auto-columns: 1fr;
   align-items: stretch;
   gap: 2px;
-  padding: 4px;
-  border-radius: 15px;
-  background-color: var(--sel-color-surface);
+  padding: var(--space-segmented-inset);
+  border-radius: var(--radius-15);
+  background-color: var(--color-surface-subtle);
 }
 
 .segmentedDefault {
@@ -137,31 +114,31 @@
   justify-content: center;
   height: 100%;
   padding: 0 16px;
-  border-radius: 12px;
+  border-radius: var(--radius-12);
   background-color: transparent;
-  color: var(--sel-color-text-secondary);
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 1.5;
+  color: var(--color-text-description);
+  font-size: var(--font-size-b3);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-typography);
   white-space: nowrap;
 }
 
 .segmentedOption:hover:not(:disabled) {
-  color: var(--sel-color-text-primary);
+  color: var(--color-text-default);
 }
 
 .segmentedOptionSelected {
-  background-color: var(--sel-color-dark);
-  color: var(--sel-color-white);
+  background-color: var(--color-action-primary);
+  color: var(--color-text-on-dark);
 }
 
 .segmentedOptionSelected:hover:not(:disabled) {
-  background-color: var(--sel-color-dark-hover);
-  color: var(--sel-color-white);
+  background-color: var(--color-action-primary-hover);
+  color: var(--color-text-on-dark);
 }
 
 .segmentedOption:disabled {
-  color: var(--sel-color-disabled-text);
+  color: var(--color-text-disabled);
 }
 
 /* 칩 (칩, 선택 / 칩, 기본) */
@@ -172,35 +149,35 @@
   min-width: 99px;
   height: 42px;
   padding: 0 18px;
-  border-radius: 22px;
-  background-color: var(--sel-color-white);
-  border: 1px solid var(--sel-color-border-light);
-  color: var(--sel-color-text-secondary);
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.5;
+  border-radius: var(--radius-22);
+  background-color: var(--color-text-on-dark);
+  border: var(--border-width-default) solid var(--color-border-default);
+  color: var(--color-text-description);
+  font-size: var(--font-size-b4);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-typography);
   white-space: nowrap;
 }
 
 .chip:hover:not(:disabled) {
-  background-color: var(--sel-color-white-hover);
+  background-color: var(--color-surface-hover);
 }
 
 .chipSelected {
-  background-color: var(--sel-color-dark);
-  border-color: var(--sel-color-dark);
-  color: var(--sel-color-white);
+  background-color: var(--color-action-primary);
+  border-color: var(--color-action-primary);
+  color: var(--color-text-on-dark);
 }
 
 .chipSelected:hover:not(:disabled) {
-  background-color: var(--sel-color-dark-hover);
-  border-color: var(--sel-color-dark-hover);
+  background-color: var(--color-action-primary-hover);
+  border-color: var(--color-action-primary-hover);
 }
 
 .chip:disabled {
-  background-color: var(--sel-color-disabled-bg);
-  border-color: var(--sel-color-disabled-bg);
-  color: var(--sel-color-disabled-text);
+  background-color: var(--color-surface-disabled);
+  border-color: var(--color-surface-disabled);
+  color: var(--color-text-disabled);
 }
 
 /* 글꼴 카드 (글꼴 카드, 선택 131x160 / 글꼴 카드, 기본 133x160) */
@@ -213,38 +190,38 @@
   width: 133px;
   height: 160px;
   padding: 16px;
-  border-radius: 18px;
-  background-color: var(--sel-color-white);
-  border: 1px solid var(--sel-color-border-light);
-  color: var(--sel-color-text-primary);
+  border-radius: var(--radius-18);
+  background-color: var(--color-text-on-dark);
+  border: var(--border-width-default) solid var(--color-border-default);
+  color: var(--color-text-default);
 }
 
 .fontCard:hover:not(:disabled) {
-  background-color: var(--sel-color-white-hover);
+  background-color: var(--color-surface-hover);
 }
 
 .fontCardSelected {
   width: 131px;
-  background-color: var(--sel-color-dark);
-  border-color: var(--sel-color-dark);
-  color: var(--sel-color-white);
+  background-color: var(--color-action-primary);
+  border-color: var(--color-action-primary);
+  color: var(--color-text-on-dark);
 }
 
 .fontCardSelected:hover:not(:disabled) {
-  background-color: var(--sel-color-dark-hover);
-  border-color: var(--sel-color-dark-hover);
+  background-color: var(--color-action-primary-hover);
+  border-color: var(--color-action-primary-hover);
 }
 
 .fontCard:disabled {
-  background-color: var(--sel-color-disabled-bg);
-  border-color: var(--sel-color-disabled-bg);
-  color: var(--sel-color-disabled-text);
+  background-color: var(--color-surface-disabled);
+  border-color: var(--color-surface-disabled);
+  color: var(--color-text-disabled);
 }
 
 .fontPreview {
   font-family: var(--sel-font-gothic-preview);
   font-size: 44px;
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
   line-height: 1;
   letter-spacing: 0;
 }
@@ -255,18 +232,18 @@
 }
 
 .fontLabel {
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.5;
-  color: var(--sel-color-text-secondary);
+  font-size: var(--font-size-b4);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-typography);
+  color: var(--color-text-description);
 }
 
 .fontCardSelected .fontLabel {
-  color: var(--sel-color-white);
+  color: var(--color-text-on-dark);
 }
 
 .fontCard:disabled .fontLabel {
-  color: var(--sel-color-disabled-text);
+  color: var(--color-text-disabled);
 }
 
 /* 체크 (체크, 선택 / 체크, 기본) */
@@ -301,10 +278,10 @@
   justify-content: center;
   width: 26px;
   height: 26px;
-  border-radius: 13px;
+  border-radius: var(--radius-13);
   background-color: transparent;
-  border: 1px solid var(--sel-color-border-circle);
-  color: var(--sel-color-white);
+  border: var(--border-width-default) solid var(--color-border-unselected);
+  color: var(--color-text-on-dark);
   flex-shrink: 0;
   transition:
     background-color 140ms ease,
@@ -312,35 +289,35 @@
 }
 
 .checkboxWrapper:hover .checkboxInput:not(:disabled) + .checkboxVisual {
-  background-color: var(--sel-color-white-hover);
+  background-color: var(--color-surface-hover);
 }
 
 .checkboxInput:checked + .checkboxVisual {
-  background-color: var(--sel-color-dark);
-  border-color: var(--sel-color-dark);
+  background-color: var(--color-action-primary);
+  border-color: var(--color-action-primary);
 }
 
 .checkboxWrapper:hover .checkboxInput:checked:not(:disabled) + .checkboxVisual {
-  background-color: var(--sel-color-dark-hover);
-  border-color: var(--sel-color-dark-hover);
+  background-color: var(--color-action-primary-hover);
+  border-color: var(--color-action-primary-hover);
 }
 
 .checkboxInput:focus-visible + .checkboxVisual {
-  outline: 2px solid var(--sel-focus-ring);
+  outline: 2px solid var(--color-focus-ring);
   outline-offset: 2px;
 }
 
 .checkboxInput:disabled + .checkboxVisual {
-  background-color: var(--sel-color-disabled-bg);
-  border-color: var(--sel-color-disabled-bg);
-  color: var(--sel-color-disabled-text);
+  background-color: var(--color-surface-disabled);
+  border-color: var(--color-surface-disabled);
+  color: var(--color-text-disabled);
 }
 
 .checkboxLabel {
-  font-size: 14px;
-  font-weight: 500;
+  font-size: var(--font-size-b4);
+  font-weight: var(--font-weight-medium);
   line-height: 1.4;
-  color: var(--sel-color-text-primary);
+  color: var(--color-text-default);
 }
 
 /* 스위치 (스위치, 켜짐 / 꺼짐) */
@@ -350,32 +327,32 @@
   width: 56px;
   height: 32px;
   padding: 4px;
-  border-radius: 16px;
-  background-color: var(--sel-color-border-circle);
+  border-radius: var(--radius-16);
+  background-color: var(--color-border-unselected);
 }
 
 .switch:hover:not(:disabled) {
-  background-color: #c7c7ce;
+  background-color: var(--color-switch-off-hover);
 }
 
 .switchChecked {
-  background-color: var(--sel-color-dark);
+  background-color: var(--color-action-primary);
 }
 
 .switchChecked:hover:not(:disabled) {
-  background-color: var(--sel-color-dark-hover);
+  background-color: var(--color-action-primary-hover);
 }
 
 .switch:disabled {
-  background-color: var(--sel-color-disabled-bg);
+  background-color: var(--color-surface-disabled);
 }
 
 .switchThumb {
   display: block;
   width: 24px;
   height: 24px;
-  border-radius: 12px;
-  background-color: var(--sel-color-white);
+  border-radius: var(--radius-12);
+  background-color: var(--color-text-on-dark);
   transform: translateX(0);
   transition: transform 160ms ease;
 }
@@ -391,22 +368,22 @@
   justify-content: center;
   width: 38px;
   height: 38px;
-  border-radius: 19px;
-  background-color: var(--sel-color-white);
-  border: 1px solid var(--sel-color-border-light);
+  border-radius: var(--radius-19);
+  background-color: var(--color-text-on-dark);
+  border: var(--border-width-default) solid var(--color-border-default);
 }
 
 .colorCircle:hover:not(:disabled) {
-  background-color: var(--sel-color-white-hover);
+  background-color: var(--color-surface-hover);
 }
 
 .colorSwatchSelected {
   background-color: transparent;
-  border: 2px solid var(--sel-color-dark);
+  border: var(--border-width-selected) solid var(--color-action-primary);
 }
 
 .colorSwatchSelected:hover:not(:disabled) {
-  border-color: var(--sel-color-dark-hover);
+  border-color: var(--color-action-primary-hover);
 }
 
 .colorSwatchDot {
@@ -417,7 +394,7 @@
 }
 
 .colorAdd {
-  color: var(--sel-color-text-secondary);
+  color: var(--color-text-description);
 }
 
 .colorCircle:disabled {
@@ -441,7 +418,7 @@
 }
 
 .slider:focus-visible {
-  outline: 2px solid var(--sel-focus-ring);
+  outline: 2px solid var(--color-focus-ring);
   outline-offset: 4px;
   border-radius: 4px;
 }
@@ -453,13 +430,13 @@
 
 .slider::-webkit-slider-runnable-track {
   height: 6px;
-  border-radius: 30px;
+  border-radius: var(--radius-30);
   background: linear-gradient(
     to right,
-    var(--sel-color-dark) 0%,
-    var(--sel-color-dark) var(--sel-slider-percent),
-    var(--sel-color-track-inactive) var(--sel-slider-percent),
-    var(--sel-color-track-inactive) 100%
+    var(--color-action-primary) 0%,
+    var(--color-action-primary) var(--sel-slider-percent),
+    var(--color-slider-track-inactive) var(--sel-slider-percent),
+    var(--color-slider-track-inactive) 100%
   );
 }
 
@@ -471,8 +448,8 @@
   margin-top: -6px;
   border: none;
   border-radius: 50%;
-  background-color: var(--sel-color-dark);
-  box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.15);
+  background-color: var(--color-action-primary);
+  box-shadow: 0 0 4px 0 var(--color-slider-thumb-shadow);
   transition: transform 140ms ease;
 }
 
@@ -482,14 +459,14 @@
 
 .slider::-moz-range-track {
   height: 6px;
-  border-radius: 30px;
-  background-color: var(--sel-color-track-inactive);
+  border-radius: var(--radius-30);
+  background-color: var(--color-slider-track-inactive);
 }
 
 .slider::-moz-range-progress {
   height: 6px;
-  border-radius: 30px;
-  background-color: var(--sel-color-dark);
+  border-radius: var(--radius-30);
+  background-color: var(--color-action-primary);
 }
 
 .slider::-moz-range-thumb {
@@ -497,8 +474,8 @@
   height: 18px;
   border: none;
   border-radius: 50%;
-  background-color: var(--sel-color-dark);
-  box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.15);
+  background-color: var(--color-action-primary);
+  box-shadow: 0 0 4px 0 var(--color-slider-thumb-shadow);
   transition: transform 140ms ease;
 }
 
@@ -508,11 +485,11 @@
   align-items: center;
   justify-content: center;
   padding: 0 9px;
-  font-family: var(--sel-font-family);
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: -0.02em;
+  font-family: var(--font-pretendard);
+  font-size: var(--font-size-c1);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
   white-space: nowrap;
 }
 
@@ -524,33 +501,33 @@
   min-width: 57px;
   height: 30px;
   padding: 5px 7px;
-  border-radius: 10px;
-  background-color: var(--sel-color-white);
-  border: 1px solid var(--sel-color-border-light);
-  color: var(--sel-color-text-ratio);
+  border-radius: var(--radius-10);
+  background-color: var(--color-text-on-dark);
+  border: var(--border-width-default) solid var(--color-border-default);
+  color: var(--color-tag-ratio-text);
 }
 
 .tagRatio.tagInteractive:hover:not(:disabled) {
-  background-color: var(--sel-color-white-hover);
+  background-color: var(--color-surface-hover);
 }
 
 .tagRatioSelected {
-  background-color: var(--sel-color-dark);
-  border-color: var(--sel-color-dark);
-  color: var(--sel-color-white);
+  background-color: var(--color-action-primary);
+  border-color: var(--color-action-primary);
+  color: var(--color-text-on-dark);
 }
 
 .tagRecommend {
   min-width: 40px;
   height: 34px;
-  border-radius: 30px;
-  background-color: var(--sel-color-recommend);
+  border-radius: var(--radius-30);
+  background-color: var(--color-tag-recommended);
   border: none;
-  color: var(--sel-color-white);
+  color: var(--color-text-on-dark);
 }
 
 .tagRecommend.tagInteractive:hover:not(:disabled) {
-  background-color: var(--sel-color-recommend-hover);
+  background-color: var(--color-tag-recommended-hover);
 }
 
 @media (prefers-reduced-motion: reduce) {

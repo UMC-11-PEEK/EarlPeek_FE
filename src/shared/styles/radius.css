@@ -1,7 +1,13 @@
 :root {
+  --radius-10: 10px;
   --radius-12: 12px;
+  --radius-13: 13px;
   --radius-15: 15px;
   --radius-16: 16px;
+  --radius-18: 18px;
+  --radius-19: 19px;
   --radius-20: 20px;
+  --radius-22: 22px;
   --radius-28: 28px;
+  --radius-30: 30px;
 }

@@ -1,0 +1,5 @@
+:root {
+  /* variant를 지정하지 않은 버튼은 브라우저 기본 모양을 사용한다. */
+  --button-native-appearance: auto;
+  --button-native-box-sizing: border-box;
+}
