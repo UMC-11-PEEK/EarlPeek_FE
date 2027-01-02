@@ -39,4 +39,17 @@
   --color-brand-naver-hover: #02b350;
   --color-brand-google-border: rgba(116, 119, 117, 0.44);
   --color-brand-google-text: #1f1f1f;
+
+  /* 선택 컴포넌트 */
+  --color-selection-tab-text: rgba(18, 18, 18, 0.6);
+  --color-selection-tab-count: rgba(18, 18, 18, 0.4);
+  --color-selection-tab-count-selected: rgba(255, 255, 255, 0.6);
+  --color-switch-off-hover: #c7c7ce;
+  --color-slider-track-inactive: #e5e5e7;
+  --color-slider-thumb-shadow: rgba(0, 0, 0, 0.15);
+  --color-tag-ratio-text: #767676;
+  --color-tag-recommended-hover: #4746bd;
+
+  /* 작품 카드 */
+  --color-artwork-card-muted: #5c5c62;
 }

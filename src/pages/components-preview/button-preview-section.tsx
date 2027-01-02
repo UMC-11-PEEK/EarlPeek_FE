@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { Button } from '@/shared/ui/button';
 import { ArtworkSelectButton, IconButton } from '@/shared/ui/icon-button';
 import { SocialLoginButton } from '@/shared/ui/social-login-button';
-import styles from './button-preview-page.module.css';
+import styles from './components-preview.module.css';
 
 interface ButtonExampleProps {
   children: ReactNode;
@@ -26,10 +26,12 @@ function ButtonExample({ children, label, details, note }: ButtonExampleProps) {
   );
 }
 
-export function ButtonPreviewPage() {
+export function ButtonPreviewSection() {
   return (
-    <main className={styles.preview}>
-      <h1 className="type-pretendard-h5-semibold">버튼</h1>
+    <section id="buttons" className={styles.section} aria-labelledby="buttons-heading">
+      <h2 id="buttons-heading" className="type-pretendard-h5-semibold">
+        버튼
+      </h2>
 
       <div className={styles.row}>
         <ButtonExample label="큰 버튼" details="468 × 65, R16, #303038" note="글자 B2 Medium">
@@ -85,6 +87,9 @@ export function ButtonPreviewPage() {
         <ButtonExample label="줄이기" details="34 × 34, R17, #FFFFFF" note="늘리기도 같은 규격">
           <IconButton action="zoom-out" />
         </ButtonExample>
+        <ButtonExample label="늘리기" details="34 × 34, R17, #FFFFFF">
+          <IconButton action="zoom-in" />
+        </ButtonExample>
       </div>
 
       <div className={styles.row}>
@@ -94,7 +99,10 @@ export function ButtonPreviewPage() {
         <ButtonExample label="작품 선택 후" details="54 × 54">
           <ArtworkSelectButton selected />
         </ButtonExample>
+        <ButtonExample label="기본 HTML 버튼" details="variant 미지정">
+          <Button>기본 버튼</Button>
+        </ButtonExample>
       </div>
-    </main>
+    </section>
   );
 }

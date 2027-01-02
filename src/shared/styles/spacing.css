@@ -3,6 +3,8 @@
   --space-card-inset: 28px;
   --space-panel-inset: var(--space-card-inset);
   --space-popup-inset: 40px;
+  --space-segmented-inset: 4px;
+  --space-artwork-card-gap: 16px;
 
   /* PC 그리드 · 피그마 1920px 화면 기준 */
   --desktop-grid-columns: 12;
@@ -11,5 +13,6 @@
 
   /* 테두리와 SVG 아이콘 선 두께 */
   --border-width-default: 1px;
+  --border-width-selected: 2px;
   --icon-stroke-width: 1.8;
 }

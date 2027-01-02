@@ -2,23 +2,17 @@
 .card {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: var(--space-artwork-card-gap);
   box-sizing: border-box;
   width: 100%;
-  border: 1px solid #ebebeb;
-  border-radius: 20px;
-  background-color: #ffffff;
-  color: #121212;
-  font-family:
-    'Pretendard',
-    -apple-system,
-    BlinkMacSystemFont,
-    'Apple SD Gothic Neo',
-    'Noto Sans KR',
-    sans-serif;
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: -0.02em;
+  border: var(--border-width-default) solid var(--color-border-default);
+  border-radius: var(--radius-20);
+  background-color: var(--color-surface);
+  color: var(--color-text-default);
+  font-family: var(--font-pretendard);
+  font-size: var(--font-size-b3);
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
   text-align: left;
   cursor: pointer;
   transition:
@@ -27,23 +21,23 @@
 }
 
 .card:hover {
-  background-color: #f7f7f8;
+  background-color: var(--color-surface-hover);
 }
 
 .card:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 2px solid var(--color-focus-ring);
   outline-offset: 2px;
 }
 
 .selected {
-  border-color: #303038;
-  background-color: #303038;
-  color: #ffffff;
+  border-color: var(--color-action-primary);
+  background-color: var(--color-action-primary);
+  color: var(--color-text-on-dark);
 }
 
 .selected:hover {
-  border-color: #25252c;
-  background-color: #25252c;
+  border-color: var(--color-action-primary-hover);
+  background-color: var(--color-action-primary-hover);
 }
 
 .image {
@@ -59,7 +53,7 @@
 .title {
   margin: 0;
   overflow: hidden;
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -74,12 +68,12 @@
 .smallImage {
   width: 72px;
   height: 72px;
-  border-radius: 12px;
+  border-radius: var(--radius-12);
 }
 
 .text {
   margin: 0;
-  color: #5c5c62;
+  color: var(--color-artwork-card-muted);
 }
 
 .selected .text {
@@ -96,17 +90,17 @@
 .largeImage {
   width: 120px;
   height: 120px;
-  border-radius: 20px;
+  border-radius: var(--radius-20);
 }
 
 .representative {
   margin: 4px 0 0;
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
 }
 
 .handle {
   flex-shrink: 0;
-  color: #5c5c62;
+  color: var(--color-artwork-card-muted);
 }
 
 /* 추가 */
@@ -115,21 +109,6 @@
   gap: 6px;
   max-width: 412px;
   height: 148px;
-  border: var(--border-width-default) solid var(--color-border-default);
-  border-radius: var(--radius-20);
-  background-color: var(--color-surface);
-  color: var(--color-text-default);
-  font-family: var(--font-pretendard);
   font-size: var(--font-size-b2);
   font-weight: var(--font-weight-medium);
-  line-height: var(--line-height-typography);
-  letter-spacing: var(--letter-spacing-pretendard);
-}
-
-.add:hover {
-  background-color: var(--color-surface-hover);
-}
-
-.add:focus-visible {
-  outline-color: var(--color-focus-ring);
 }

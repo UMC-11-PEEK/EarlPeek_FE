@@ -54,6 +54,8 @@
   --font-size-b1: 20px;
   --font-size-b2: 18px;
   --font-size-b3: 16px;
+  --font-size-b4: 14px;
+  --font-size-c1: 12px;
   --font-weight-medium: 500;
   --line-height-typography: 1.5;
   --letter-spacing-paperlogy: 0;
@@ -188,7 +190,7 @@
 
 .type-pretendard-b4-medium {
   font-family: var(--font-pretendard);
-  font-size: 14px;
+  font-size: var(--font-size-b4);
   font-weight: var(--font-weight-medium);
   line-height: var(--line-height-typography);
   letter-spacing: var(--letter-spacing-pretendard);
@@ -196,7 +198,7 @@
 
 .type-pretendard-b4-regular {
   font-family: var(--font-pretendard);
-  font-size: 14px;
+  font-size: var(--font-size-b4);
   font-weight: 400;
   line-height: var(--line-height-typography);
   letter-spacing: var(--letter-spacing-pretendard);
@@ -206,7 +208,7 @@
 
 .type-paperlogy-b4-medium {
   font-family: var(--font-paperlogy);
-  font-size: 14px;
+  font-size: var(--font-size-b4);
   font-weight: var(--font-weight-medium);
   line-height: var(--line-height-typography);
   letter-spacing: var(--letter-spacing-paperlogy);
@@ -216,7 +218,7 @@
 
 .type-pretendard-c1-medium {
   font-family: var(--font-pretendard);
-  font-size: 12px;
+  font-size: var(--font-size-c1);
   font-weight: var(--font-weight-medium);
   line-height: var(--line-height-typography);
   letter-spacing: var(--letter-spacing-pretendard);
@@ -224,7 +226,7 @@
 
 .type-pretendard-c1-regular {
   font-family: var(--font-pretendard);
-  font-size: 12px;
+  font-size: var(--font-size-c1);
   font-weight: 400;
   line-height: var(--line-height-typography);
   letter-spacing: var(--letter-spacing-pretendard);
