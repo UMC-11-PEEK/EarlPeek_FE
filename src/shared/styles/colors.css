@@ -1,0 +1,22 @@
+:root {
+  /* 기본 */
+  --color-action-primary: #303038;
+  --color-text-default: #121212;
+  --color-text-description: #5c5c63;
+  --color-text-muted: #737378;
+  --color-icon-toolbar: #646464;
+
+  /* 면과 선 */
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f9f9f9;
+  --color-surface-disabled: #e9e9ec;
+  --color-border-default: #ebebeb;
+  --color-border-unselected: #d5d5da;
+
+  /* 상태와 로그인 */
+  --color-danger: #e5262b;
+  --color-tag-recommended: #5453d0;
+  --color-text-disabled: #8a8a90;
+  --color-brand-kakao: #fee500;
+  --color-brand-naver: #03c75a;
+}

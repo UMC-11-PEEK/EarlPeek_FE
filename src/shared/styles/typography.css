@@ -1,0 +1,225 @@
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('../assets/fonts/Paperlogy-3Light.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('../assets/fonts/Paperlogy-4Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('../assets/fonts/Paperlogy-5Medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../assets/fonts/Pretendard-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../assets/fonts/Pretendard-Medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../assets/fonts/Pretendard-SemiBold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  --font-paperlogy: 'Paperlogy', sans-serif;
+  --font-pretendard: 'Pretendard', sans-serif;
+  --line-height-typography: 1.5;
+  --letter-spacing-paperlogy: 0;
+  --letter-spacing-pretendard: -0.02em;
+}
+
+/* Head · Paperlogy */
+
+.type-paperlogy-h2-light {
+  font-family: var(--font-paperlogy);
+  font-size: 48px;
+  font-weight: 300;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-paperlogy);
+}
+
+.type-paperlogy-h3-medium {
+  font-family: var(--font-paperlogy);
+  font-size: 40px;
+  font-weight: 500;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-paperlogy);
+}
+
+.type-paperlogy-h3-regular {
+  font-family: var(--font-paperlogy);
+  font-size: 40px;
+  font-weight: 400;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-paperlogy);
+}
+
+.type-paperlogy-h3-light {
+  font-family: var(--font-paperlogy);
+  font-size: 40px;
+  font-weight: 300;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-paperlogy);
+}
+
+.type-paperlogy-h4-regular {
+  font-family: var(--font-paperlogy);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-paperlogy);
+}
+
+.type-paperlogy-h5-regular {
+  font-family: var(--font-paperlogy);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-paperlogy);
+}
+
+.type-paperlogy-h6-regular {
+  font-family: var(--font-paperlogy);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-paperlogy);
+}
+
+/* Head · Pretendard */
+
+.type-pretendard-h5-semibold {
+  font-family: var(--font-pretendard);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.type-pretendard-h5-medium {
+  font-family: var(--font-pretendard);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.type-pretendard-h5-regular {
+  font-family: var(--font-pretendard);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+/* Body · Pretendard */
+
+.type-pretendard-b1-medium {
+  font-family: var(--font-pretendard);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.type-pretendard-b2-medium {
+  font-family: var(--font-pretendard);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.type-pretendard-b2-regular {
+  font-family: var(--font-pretendard);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.type-pretendard-b3-medium {
+  font-family: var(--font-pretendard);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.type-pretendard-b3-regular {
+  font-family: var(--font-pretendard);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.type-pretendard-b4-medium {
+  font-family: var(--font-pretendard);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.type-pretendard-b4-regular {
+  font-family: var(--font-pretendard);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+/* Body · Paperlogy */
+
+.type-paperlogy-b4-medium {
+  font-family: var(--font-paperlogy);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-paperlogy);
+}
+
+/* Caption · Pretendard */
+
+.type-pretendard-c1-medium {
+  font-family: var(--font-pretendard);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}
+
+.type-pretendard-c1-regular {
+  font-family: var(--font-pretendard);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: var(--line-height-typography);
+  letter-spacing: var(--letter-spacing-pretendard);
+}

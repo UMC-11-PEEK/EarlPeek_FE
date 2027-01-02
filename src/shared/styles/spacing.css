@@ -1,0 +1,15 @@
+:root {
+  /* 카드, 패널, 팝업 안쪽 여백 */
+  --space-card-inset: 28px;
+  --space-panel-inset: var(--space-card-inset);
+  --space-popup-inset: 40px;
+
+  /* PC 그리드 · 피그마 1920px 화면 기준 */
+  --desktop-grid-columns: 12;
+  --desktop-grid-padding: 50px;
+  --desktop-grid-gap: 24px;
+
+  /* 테두리와 SVG 아이콘 선 두께 */
+  --border-width-default: 1px;
+  --icon-stroke-width: 1.8;
+}
